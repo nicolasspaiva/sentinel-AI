@@ -28,8 +28,8 @@ Siga estas instruções para configurar e rodar o projeto SentinelAI em seu ambi
 Abra seu terminal e clone o repositório do GitHub:
 
 ```bash
-git clone <URL_DO_SEU_REPOSITORIO_PUBLICO_AQUI>
-cd sentinel-ai # Ou o nome da pasta do seu repositório
+git clone git@github.com:fabegalo/sentinel-AI.git
+cd sentinel-AI
 ```
 
 ### 2. Configurar Variáveis de Ambiente
@@ -60,23 +60,27 @@ Após a instalação das dependências, você pode iniciar o servidor de desenvo
 npm run dev
 ```
 
-Isso iniciará a aplicação Next.js. Por padrão, ela estará acessível em `http://localhost:9002`.
+Isso iniciará a aplicação Next.js. Por padrão, ela estará acessível em `http://localhost:9002`. As funcionalidades de IA do Genkit estarão operacionais através deste servidor, desde que a chave de API esteja configurada.
 
-### 5. (Opcional) Rodar o Servidor de Desenvolvimento do Genkit
+### 5. Build para Produção (Opcional)
 
-Se você deseja testar ou depurar os fluxos do Genkit separadamente, ou ver logs mais detalhados das operações de IA, você pode rodar o servidor de desenvolvimento do Genkit em um terminal separado:
-
-```bash
-npm run genkit:dev
-```
-
-Ou, se preferir que ele reinicie automaticamente ao modificar os arquivos de fluxo:
+Se você deseja fazer o build da aplicação para um ambiente de produção:
 
 ```bash
-npm run genkit:watch
+npm run build
 ```
 
-O Genkit Developer UI estará acessível em `http://localhost:4000` (ou na porta que o Genkit indicar no terminal).
+Este comando criará uma versão otimizada da sua aplicação na pasta `.next`.
+
+### 6. Iniciar o Servidor de Produção (Opcional)
+
+Após fazer o build, você pode iniciar o servidor de produção:
+
+```bash
+npm run start
+```
+
+Este comando iniciará a aplicação a partir dos arquivos de build otimizados. Por padrão, ela também estará acessível em `http://localhost:9002` (ou na porta especificada se o script `start` no `package.json` for modificado).
 
 ### Estrutura de Dados Local
 
