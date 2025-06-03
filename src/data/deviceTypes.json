@@ -1,0 +1,167 @@
+[
+  {
+    "name": "Pump",
+    "defaultMetrics": [
+      {
+        "name": "Pressure",
+        "unit": "bar",
+        "valueRange": [
+          10,
+          15
+        ],
+        "precision": 1
+      },
+      {
+        "name": "Flow Rate",
+        "unit": "L/min",
+        "valueRange": [
+          50,
+          70
+        ],
+        "precision": 1
+      },
+      {
+        "name": "Temperature",
+        "unit": "°C",
+        "valueRange": [
+          20,
+          30
+        ],
+        "precision": 1
+      }
+    ]
+  },
+  {
+    "name": "Sensor",
+    "defaultMetrics": [
+      {
+        "name": "Temperature",
+        "unit": "°C",
+        "valueRange": [
+          15,
+          30
+        ],
+        "precision": 1
+      },
+      {
+        "name": "Humidity",
+        "unit": "%",
+        "valueRange": [
+          40,
+          70
+        ],
+        "precision": 1
+      },
+      {
+        "name": "CO2 Level",
+        "unit": "ppm",
+        "valueRange": [
+          400,
+          600
+        ],
+        "precision": 0
+      }
+    ]
+  },
+  {
+    "name": "Motor",
+    "defaultMetrics": [
+      {
+        "name": "Speed",
+        "unit": "RPM",
+        "valueRange": [
+          1000,
+          1500
+        ],
+        "precision": 0
+      },
+      {
+        "name": "Vibration",
+        "unit": "g",
+        "valueRange": [
+          0.5,
+          2.5
+        ],
+        "precision": 2
+      },
+      {
+        "name": "Current",
+        "unit": "A",
+        "valueRange": [
+          1,
+          4
+        ],
+        "precision": 1
+      }
+    ]
+  },
+  {
+    "name": "Vibration Sensor — IFM VSA Series",
+    "defaultMetrics": [
+      {
+        "name": "RMS Vibration Velocity",
+        "unit": "mm/s",
+        "valueRange": [
+          0,
+          10
+        ],
+        "precision": 2
+      },
+      {
+        "name": "Peak Vibration Acceleration",
+        "unit": "m/s²",
+        "valueRange": [
+          0,
+          50
+        ],
+        "precision": 1
+      },
+      {
+        "name": "Temperature",
+        "unit": "°C",
+        "valueRange": [
+          -20,
+          80
+        ],
+        "precision": 0
+      },
+      {
+        "name": "Crest Factor",
+        "unit": "-",
+        "valueRange": [
+          1,
+          5
+        ],
+        "precision": 2
+      },
+      {
+        "name": "Frequency Spectrum",
+        "unit": "Hz",
+        "valueRange": [
+          10,
+          5000
+        ],
+        "precision": 0
+      },
+      {
+        "name": "Operational Hours",
+        "unit": "hours",
+        "valueRange": [
+          0,
+          100000
+        ],
+        "precision": 0
+      },
+      {
+        "name": "Status",
+        "unit": "-",
+        "valueRange": [
+          1,
+          3
+        ],
+        "precision": 0,
+        "isStatusMetric": true
+      }
+    ]
+  }
+]

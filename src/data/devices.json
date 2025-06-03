@@ -1,0 +1,170 @@
+[
+  {
+    "id": "dev-json-001",
+    "name": "Alpha Pump (JSON)",
+    "status": "active",
+    "lastSeen": "2024-07-29T10:00:00.000Z",
+    "location": "Factory A, Sector 2 - JSON",
+    "type": "Pump",
+    "metrics": [
+      {
+        "name": "Pressure",
+        "value": 12.1,
+        "unit": "bar"
+      },
+      {
+        "name": "Flow Rate",
+        "value": 58.5,
+        "unit": "L/min"
+      },
+      {
+        "name": "Temperature",
+        "value": 23.5,
+        "unit": "°C"
+      }
+    ],
+    "ipAddress": "192.168.1.201",
+    "firmwareVersion": "j1.0.0",
+    "createdAt": "2024-07-29T09:00:00.000Z",
+    "parameterConfig": {
+      "Pressure": {
+        "expectedMin": 10,
+        "expectedMax": 90,
+        "alertThreshold": 30
+      },
+      "Temperature": {
+        "expectedMin": 20,
+        "expectedMax": 28,
+        "alertThreshold": 30
+      }
+    }
+  },
+  {
+    "id": "dev-json-002",
+    "name": "Gamma Sensor (JSON)",
+    "status": "active",
+    "lastSeen": "2024-07-29T11:00:00.000Z",
+    "location": "Refinery B, Zone 5 - JSON",
+    "type": "Sensor",
+    "metrics": [
+      {
+        "name": "Temperature",
+        "value": 33,
+        "unit": "°C"
+      },
+      {
+        "name": "Humidity",
+        "value": 60.1,
+        "unit": "%"
+      },
+      {
+        "name": "CO2 Level",
+        "value": 450,
+        "unit": "ppm"
+      }
+    ],
+    "ipAddress": "192.168.1.202",
+    "firmwareVersion": "j2.1.0",
+    "createdAt": "2024-07-29T09:05:00.000Z",
+    "parameterConfig": {
+      "Temperature": {
+        "expectedMax": 90,
+        "alertThreshold": 50,
+        "expectedMin": 10
+      }
+    }
+  },
+  {
+    "id": "dev-json-003",
+    "name": "Omega Motor (JSON)",
+    "status": "inactive",
+    "lastSeen": "2024-07-27T08:00:00.000Z",
+    "location": "Warehouse C, Bay 3 - JSON",
+    "type": "Motor",
+    "metrics": [
+      {
+        "name": "Speed",
+        "value": 0,
+        "unit": "RPM"
+      },
+      {
+        "name": "Vibration",
+        "value": 0.1,
+        "unit": "g"
+      },
+      {
+        "name": "Current",
+        "value": 0,
+        "unit": "A"
+      }
+    ],
+    "ipAddress": "192.168.1.203",
+    "firmwareVersion": "j1.2.0",
+    "createdAt": "2024-07-29T09:10:00.000Z"
+  },
+  {
+    "id": "dev-json-1748392521948-h8ifa",
+    "name": "Vibration Sensor Test",
+    "type": "Vibration Sensor — IFM VSA Series",
+    "location": "Lab 1, Bench 2",
+    "ipAddress": "192.168.1.115",
+    "firmwareVersion": "vs-2.3.1",
+    "status": "active",
+    "lastSeen": "2025-05-28T00:35:21.948Z",
+    "metrics": [
+      {
+        "name": "RMS Vibration Velocity",
+        "value": 4.5,
+        "unit": "mm/s"
+      },
+      {
+        "name": "Peak Vibration Acceleration",
+        "value": 13.3,
+        "unit": "m/s²"
+      },
+      {
+        "name": "Temperature",
+        "value": 59,
+        "unit": "°C"
+      },
+      {
+        "name": "Crest Factor",
+        "value": 4.01,
+        "unit": "-"
+      },
+      {
+        "name": "Frequency Spectrum",
+        "value": 3978,
+        "unit": "Hz"
+      },
+      {
+        "name": "Operational Hours",
+        "value": 4684,
+        "unit": "hours"
+      },
+      {
+        "name": "Status",
+        "value": 1,
+        "unit": "-",
+        "isStatusMetric": true
+      }
+    ],
+    "createdAt": "2025-05-28T00:35:21.948Z",
+    "parameterConfig": {
+      "Status": {
+        "expectedValue": 1,
+        "alertValue": 0
+      },
+      "RMS Vibration Velocity": {
+        "expectedMin": 2,
+        "expectedMax": 4.5,
+        "alertThreshold": 2
+      },
+      "Temperature": {
+        "expectedMin": 0,
+        "expectedMax": 70,
+        "alertThreshold": 10
+      }
+    }
+  }
+]
